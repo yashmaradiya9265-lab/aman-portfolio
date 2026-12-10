@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume — Aman Mishra | Senior AI Engineer &amp; AI Systems Architect</title>
+  <meta name="description" content="Curriculum Vitae of Aman Mishra — Senior AI Engineer, Founding Engineer &amp; AI Systems Architect.">
+  <link href="./assets/favicon.svg" rel="icon" type="image/svg+xml">
+  <link href="./assets/favicon.png" rel="shortcut icon" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    @font-face {
+      font-family: 'Worksans';
+      src: url('./Gsap X Webflow_files/WorkSans-Regular.woff2') format('woff2');
+      font-weight: 400;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: 'Worksans';
+      src: url('./Gsap X Webflow_files/WorkSans-Medium.woff2') format('woff2');
+      font-weight: 500;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: 'Worksans';
+      src: url('./Gsap X Webflow_files/WorkSans-SemiBold.woff2') format('woff2');
+      font-weight: 600;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: 'Anton';
+      src: url('./Gsap X Webflow_files/Anton-Regular.woff2') format('woff2');
+      font-weight: 400;
+      font-style: normal;
+    }
+
+    :root {
+      --bg: #ffe9cf;
+      --ink: #080808;
+      --primary: #270f03;
+      --yellow: #ffe600;
+      --blue: #3d77ff;
+      --green: #10CD00;
+      --coral: #ff5575;
+      --card: #fffdf9;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: 'Work Sans', 'Worksans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.55;
+      padding: 2rem 1.25rem 4rem;
+    }
+
+    .page-shell {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    /* Top action bar */
+    .top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 1.75rem;
+    }
+
+    .nav-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn-neo {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-family: 'Work Sans', 'Worksans', sans-serif;
+      font-size: 13px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      text-decoration: none;
+      color: var(--ink);
+      background: var(--card);
+      border: 2.5px solid var(--ink);
+      box-shadow: 4px 4px 0px var(--ink);
+      border-radius: 999px;
+      padding: 0.55rem 1.15rem;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .btn-neo:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 6px 6px 0px var(--ink);
+    }
+
+    .btn-neo.yellow {
+      background: var(--yellow);
+    }
+
+    .btn-neo.blue {
+      background: var(--blue);
+      color: #ffffff;
+    }
+
+    .btn-neo.green {
+      background: var(--green);
+      color: #080808;
+    }
+
+    /* Hero Banner */
+    .resume-hero {
+      background: #0d0d0d;
+      color: #fff9ef;
+      border: 3.5px solid var(--ink);
+      box-shadow: 8px 8px 0px var(--ink);
+      border-radius: 18px;
+      padding: 2.25rem 2.4rem;
+      margin-bottom: 2rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .resume-hero::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0 0;
+      height: 6px;
+      background: linear-gradient(90deg, var(--green), var(--yellow), var(--blue));
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: rgba(16, 205, 0, 0.16);
+      color: #4ade80;
+      border: 1px solid rgba(74, 222, 128, 0.4);
+      border-radius: 999px;
+      padding: 4px 12px;
+      margin-bottom: 0.9rem;
+    }
+
+    .resume-hero h1 {
+      font-family: 'Anton', Impact, Arial, sans-serif;
+      font-size: clamp(2.6rem, 6vw, 4.4rem);
+      letter-spacing: 0.03em;
+      line-height: 0.98;
+      text-transform: uppercase;
+      color: #ffffff;
+      margin-bottom: 0.55rem;
+    }
+
+    .hero-roles {
+      font-size: clamp(0.9rem, 1.5vw, 1.08rem);
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--yellow);
+      margin-bottom: 1.2rem;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      padding-top: 1rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: rgba(255, 249, 239, 0.9);
+    }
+
+    .hero-meta a {
+      color: #ffffff;
+      text-decoration: none;
+      border-bottom: 1px dashed rgba(255, 230, 0, 0.65);
+    }
+
+    .hero-meta a:hover {
+      color: var(--yellow);
+    }
+
+    /* Section Block */
+    .sec-card {
+      background: var(--card);
+      border: 3px solid var(--ink);
+      box-shadow: 6px 6px 0px var(--ink);
+      border-radius: 16px;
+      padding: 1.8rem 2rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .sec-heading {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 1.15rem;
+    }
+
+    .sec-pill {
+      width: 10px;
+      height: 26px;
+      border-radius: 999px;
+      background: var(--blue);
+      border: 2px solid var(--ink);
+      flex-shrink: 0;
+    }
+
+    .sec-heading h2 {
+      font-family: 'Anton', Impact, Arial, sans-serif;
+      font-size: clamp(1.5rem, 2.8vw, 2rem);
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: var(--ink);
+      line-height: 1;
+    }
+
+    .profile-copy {
+      font-size: 0.98rem;
+      color: #1f1916;
+      line-height: 1.65;
+    }
+
+    /* Technical Expertise Table / Grid */
+    .expertise-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      border: 2.5px solid var(--ink);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .exp-row {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      border-bottom: 2px solid rgba(8, 8, 8, 0.14);
+      background: #ffffff;
+    }
+
+    .exp-row:nth-child(even) {
+      background: #fff8ed;
+    }
+
+    .exp-row:last-child {
+      border-bottom: none;
+    }
+
+    .exp-row.exp-head {
+      background: #0d0d0d;
+      color: var(--yellow);
+      font-weight: 800;
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .exp-domain {
+      padding: 0.78rem 1rem;
+      font-weight: 800;
+      font-size: 0.9rem;
+      color: #0d5c4d;
+      border-right: 2px solid rgba(8, 8, 8, 0.12);
+    }
+
+    .exp-head .exp-domain {
+      color: var(--yellow);
+      border-right-color: rgba(255, 255, 255, 0.16);
+    }
+
+    .exp-tech {
+      padding: 0.78rem 1rem;
+      font-size: 0.91rem;
+      color: #1f1916;
+    }
+
+    .exp-head .exp-tech {
+      color: #ffffff;
+    }
+
+    /* Selected Product Builds */
+    .builds-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .build-item {
+      border: 2.5px solid var(--ink);
+      border-left: 7px solid var(--blue);
+      border-radius: 12px;
+      padding: 1rem 1.2rem;
+      background: #ffffff;
+    }
+
+    .build-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 0.45rem;
+    }
+
+    .build-title {
+      font-weight: 800;
+      font-size: 1rem;
+      color: var(--ink);
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+    }
+
+    .build-sub {
+      font-weight: 700;
+      font-size: 0.85rem;
+      color: #0d5c4d;
+    }
+
+    .build-sub a {
+      color: var(--blue);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(61, 119, 255, 0.45);
+    }
+
+    .build-desc {
+      font-size: 0.93rem;
+      color: #26201d;
+      line-height: 1.55;
+    }
+
+    /* Professional Experience */
+    .role-block {
+      margin-bottom: 1.65rem;
+    }
+
+    .role-block:last-child {
+      margin-bottom: 0;
+    }
+
+    .role-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      padding: 0.65rem 1rem;
+      background: #fff6e5;
+      border: 2.5px solid var(--ink);
+      border-left: 7px solid #0d5c4d;
+      border-radius: 10px;
+      margin-bottom: 0.85rem;
+    }
+
+    .role-title {
+      font-weight: 800;
+      font-size: 1rem;
+      color: var(--ink);
+    }
+
+    .role-org {
+      color: var(--blue);
+      font-weight: 700;
+    }
+
+    .role-date {
+      font-size: 0.82rem;
+      font-weight: 800;
+      background: var(--yellow);
+      color: var(--ink);
+      border: 2px solid var(--ink);
+      border-radius: 999px;
+      padding: 2px 10px;
+    }
+
+    .role-bullets {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      padding-left: 0.25rem;
+    }
+
+    .role-bullets li {
+      position: relative;
+      padding-left: 1.2rem;
+      font-size: 0.93rem;
+      color: #1f1916;
+    }
+
+    .role-bullets li::before {
+      content: "▪";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--blue);
+      font-weight: 900;
+    }
+
+    /* Education & Certifications */
+    .edu-table {
+      border: 2.5px solid var(--ink);
+      border-radius: 12px;
+      overflow: hidden;
+      margin-bottom: 1.25rem;
+    }
+
+    .edu-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 0.72rem 1rem;
+      border-bottom: 1.5px solid rgba(8, 8, 8, 0.14);
+      background: #ffffff;
+      font-size: 0.93rem;
+    }
+
+    .edu-row:nth-child(even) {
+      background: #fff8ed;
+    }
+
+    .edu-row:last-child {
+      border-bottom: none;
+    }
+
+    .edu-row.edu-head {
+      background: #0d0d0d;
+      color: var(--yellow);
+      font-weight: 800;
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .edu-year {
+      font-weight: 800;
+      white-space: nowrap;
+      color: #080808;
+    }
+
+    .edu-head .edu-year {
+      color: #ffffff;
+    }
+
+    .availability-box {
+      background: #eef4ff;
+      border: 2.5px solid var(--ink);
+      border-left: 7px solid var(--blue);
+      border-radius: 12px;
+      padding: 0.95rem 1.2rem;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .availability-box strong {
+      color: #0d5c4d;
+    }
+
+    @media (max-width: 680px) {
+      .resume-hero {
+        padding: 1.5rem 1.25rem;
+      }
+      .sec-card {
+        padding: 1.25rem 1.1rem;
+      }
+      .exp-row {
+        grid-template-columns: 1fr;
+      }
+      .exp-domain {
+        border-right: none;
+        border-bottom: 1px dashed rgba(8, 8, 8, 0.15);
+        padding-bottom: 0.35rem;
+      }
+      .exp-tech {
+        padding-top: 0.45rem;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+      .top-bar {
+        display: none;
+      }
+      .resume-hero,
+      .sec-card {
+        box-shadow: none;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-shell">
+    <div class="top-bar">
+      <a href="index.html" class="btn-neo yellow">← Back to Portfolio</a>
+      <div class="nav-actions">
+        <a href="mailto:theamannmishraa@gmail.com" class="btn-neo green">✉ Email Aman</a>
+        <button type="button" onclick="window.print()" class="btn-neo blue">Print / Save PDF ↗</button>
+      </div>
+    </div>
+
+    <header class="resume-hero">
+      <div class="hero-eyebrow">Curriculum Vitae • Available Immediately</div>
+      <h1>Aman Mishra</h1>
+      <div class="hero-roles">Senior AI Engineer | Founding Engineer | AI Systems Architect</div>
+      <div class="hero-meta">
+        <span><a href="mailto:theamannmishraa@gmail.com">theamannmishraa@gmail.com</a></span>
+        <span>•</span>
+        <span><a href="tel:+918360915532">+91 8360915532</a></span>
+        <span>•</span>
+        <span>Ahmedabad, India</span>
+        <span>•</span>
+        <span>Open to relocation</span>
+      </div>
+    </header>
+
+    <section class="sec-card" id="profile">
+      <div class="sec-heading">
+        <div class="sec-pill"></div>
+        <h2>Professional Profile</h2>
+      </div>
+      <p class="profile-copy">
+        Product-focused AI Engineer and full-stack architect with end-to-end ownership of AI products, legal-tech platforms,
+        large-scale intellectual-property research systems, and production backends. Builds from architecture through
+        implementation and deployment: LLM applications, retrieval systems, agentic workflows, APIs, real-time collaboration,
+        data-intensive search, cloud infrastructure, and responsive web applications. Combines hands-on engineering across
+        Python, Java, Node.js, Next.js, AWS, Cloudflare, and Docker with a product mindset and experience shipping solutions
+        for international professional communities.
+      </p>
+    </section>
+
+    <section class="sec-card" id="expertise">
+      <div class="sec-heading">
+        <div class="sec-pill"></div>
+        <h2>Technical Expertise</h2>
+      </div>
+      <div class="expertise-grid">
+        <div class="exp-row exp-head">
+          <div class="exp-domain">Domain</div>
+          <div class="exp-tech">Technologies &amp; Capabilities</div>
+        </div>
+        <div class="exp-row">
+          <div class="exp-domain">AI &amp; LLM Engineering</div>
+          <div class="exp-tech">RAG, LlamaIndex, LangChain, LangGraph, MCP, Agentic workflows, OpenAI, Anthropic, Llama 3, Prompt engineering</div>
+        </div>
+        <div class="exp-row">
+          <div class="exp-domain">Model Engineering</div>
+          <div class="exp-tech">QLoRA, LoRA, PEFT, Hugging Face Transformers, 4-bit quantization, vLLM, Model routing, AI evaluation</div>
+        </div>
+        <div class="exp-row">
+          <div class="exp-domain">Search &amp; Retrieval</div>
+          <div class="exp-tech">Pinecone, Weaviate, Milvus, pgvector, FAISS, Hybrid search, BM25, Re-ranking, Embeddings, Elasticsearch</div>
+        </div>
+        <div class="exp-row">
+          <div class="exp-domain">Languages &amp; Backend</div>
+          <div class="exp-tech">Python, Java, JavaScript, TypeScript, Node.js, FastAPI, NestJS, REST APIs, GraphQL, gRPC, WebSockets</div>
+        </div>
+        <div class="exp-row">
+          <div class="exp-domain">Frontend &amp; Product</div>
+          <div class="exp-tech">React, Next.js, Tailwind CSS, Vue.js, Responsive web apps, SaaS platforms, Real-time collaboration</div>
+        </div>
+        <div class="exp-row">
+          <div class="exp-domain">Data &amp; Architecture</div>
+          <div class="exp-tech">PostgreSQL, MySQL, MongoDB, DynamoDB, Redis, BullMQ, Kafka, Microservices, CQRS, Event-driven systems</div>
+        </div>
+        <div class="exp-row">
+          <div class="exp-domain">Cloud &amp; DevOps</div>
+          <div class="exp-tech">AWS (Lambda, ECS, EC2, S3, RDS), Cloudflare, Docker, Kubernetes, Nginx, GitHub Actions, CI/CD, Linux</div>
+        </div>
+        <div class="exp-row">
+          <div class="exp-domain">Observability &amp; Quality</div>
+          <div class="exp-tech">LangSmith, Arize Phoenix, OpenTelemetry, Prometheus, Grafana, ELK, Sentry, Automated evaluation</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec-card" id="builds">
+      <div class="sec-heading">
+        <div class="sec-pill"></div>
+        <h2>Selected Product Builds</h2>
+      </div>
+      <div class="builds-list">
+        <article class="build-item">
+          <div class="build-header">
+            <span class="build-title">Women's IP Alliance (WIPA)</span>
+            <span class="build-sub"><a href="https://womensipalliance.com" target="_blank" rel="noopener noreferrer">womensipalliance.com ↗</a> • International legal-professional community</span>
+          </div>
+          <p class="build-desc">
+            Independently architected and developed a full-stack digital platform for an international intellectual-property
+            community. Built member profiles and directory, community feed and discussion forums, real-time direct messaging
+            and networking groups, mentorship and professional hubs, job board, events calendar, webinar centre, resource
+            library, and mobile access. Designed to connect IP lawyers and professionals across jurisdictions and support
+            networking, collaboration, learning, and career opportunities.
+          </p>
+        </article>
+
+        <article class="build-item">
+          <div class="build-header">
+            <span class="build-title">SallyIP</span>
+            <span class="build-sub"><a href="https://sallyip.com" target="_blank" rel="noopener noreferrer">sallyip.com ↗</a> • AI workspace for intellectual property law</span>
+          </div>
+          <p class="build-desc">
+            Developed an AI-powered legal-tech product focused on intellectual-property work, positioning it as a specialist AI
+            workspace for IP professionals. Built the product experience and underlying application workflows for AI-assisted
+            IP research and legal tasks, with a verification-first approach: domain-specific legal AI rather than a
+            general-purpose chatbot.
+          </p>
+        </article>
+
+        <article class="build-item">
+          <div class="build-header">
+            <span class="build-title">PatentMind</span>
+            <span class="build-sub">Patent and trademark intelligence search platform</span>
+          </div>
+          <p class="build-desc">
+            Built a large-scale IP search platform covering 820M+ patent, trademark, and copyright records across 82+
+            countries, as specified in the product brief. Developed the application and search experience to make
+            cross-jurisdictional IP data discoverable through a unified interface.
+          </p>
+        </article>
+
+        <article class="build-item">
+          <div class="build-header">
+            <span class="build-title">Production RAG &amp; Multi-Agent Systems</span>
+            <span class="build-sub">LlamaIndex · Pinecone · LangGraph · FastAPI · LangSmith</span>
+          </div>
+          <p class="build-desc">
+            Built hybrid BM25 and dense-retrieval pipelines with cross-encoder re-ranking, plus
+            planner/retriever/critic/formatter agent workflows. Added evaluation for faithfulness and context recall, with
+            human review checkpoints.
+          </p>
+        </article>
+
+        <article class="build-item">
+          <div class="build-header">
+            <span class="build-title">Social Daddy AI Platform</span>
+            <span class="build-sub">Node.js · React · OpenAI · Redis · BullMQ</span>
+          </div>
+          <p class="build-desc">
+            AI-powered caption generation, scheduling automation, and analytics with asynchronous queue processing designed
+            for 1,000+ managed accounts and burst workloads.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="sec-card" id="experience">
+      <div class="sec-heading">
+        <div class="sec-pill"></div>
+        <h2>Professional Experience</h2>
+      </div>
+
+      <div class="role-block">
+        <div class="role-header">
+          <div>
+            <span class="role-title">AI Engineer &amp; Full-Stack Architect</span>
+            <span class="role-org"> | Independent / Client Projects</span>
+          </div>
+          <span class="role-date">2023 – Present</span>
+        </div>
+        <ul class="role-bullets">
+          <li>Own the full product lifecycle for AI and SaaS systems: requirements, architecture, database design, API development, frontend engineering, cloud deployment, and production iteration.</li>
+          <li>Architected end-to-end RAG systems with LlamaIndex and Pinecone; improved retrieval grounding and reduced hallucinations by approximately 40% through chunking, metadata filtering, and re-ranking.</li>
+          <li>Built multi-model routing across GPT-4o, Claude 3.5, and Llama 3, reducing inference spend by 35% while maintaining response-quality targets.</li>
+          <li>Designed multi-agent research workflows with LangGraph, combining web retrieval, synthesis, critique, structured output, and human-in-the-loop checkpoints.</li>
+          <li>Deployed production services on AWS using Lambda and ECS with CI/CD, OpenTelemetry tracing, and Grafana monitoring; implemented containerised services and cloud-edge delivery workflows.</li>
+          <li>Fine-tuned Llama 3 8B with QLoRA on domain-specific data and served the model through vLLM on AWS; built evaluation pipelines for faithfulness, relevance, and groundedness.</li>
+          <li>Built Social Daddy, an AI-enabled social automation SaaS with content generation, scheduling, analytics, Redis, and BullMQ; designed for 1,000+ managed accounts and burst workloads.</li>
+          <li>Designed a high-concurrency ticketing backend (Nexus) using PostgreSQL and Firebase, including connection pooling and read-replica strategy.</li>
+        </ul>
+      </div>
+
+      <div class="role-block">
+        <div class="role-header">
+          <div>
+            <span class="role-title">Full-Stack Engineer</span>
+            <span class="role-org"> | Client Product Development</span>
+          </div>
+          <span class="role-date">2021 – 2023</span>
+        </div>
+        <ul class="role-bullets">
+          <li>Delivered 15+ production web applications across e-commerce, healthcare, real estate, and entertainment.</li>
+          <li>Built AI-assisted product features including semantic property search using vector embeddings and LLM-powered customer-facing assistants.</li>
+          <li>Developed real-time bidding and ticketing workflows using WebSockets and Redis Pub/Sub, with sub-100ms latency reported in the original project record.</li>
+          <li>Established deployment foundations using Docker, Nginx reverse proxies, and automated blue-green release workflows.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sec-card" id="education">
+      <div class="sec-heading">
+        <div class="sec-pill"></div>
+        <h2>Education &amp; Certifications</h2>
+      </div>
+      <div class="edu-table">
+        <div class="edu-row edu-head">
+          <span>Degree / Certification</span>
+          <span class="edu-year">Year</span>
+        </div>
+        <div class="edu-row">
+          <span><strong>B.Tech, Computer Science &amp; Engineering</strong></span>
+          <span class="edu-year">2020 – 2024</span>
+        </div>
+        <div class="edu-row">
+          <span>Hugging Face – Fine-tuning LLMs (PEFT / LoRA)</span>
+          <span class="edu-year">2024</span>
+        </div>
+        <div class="edu-row">
+          <span>DeepLearning.AI – LangChain for LLM Application Development</span>
+          <span class="edu-year">2024</span>
+        </div>
+        <div class="edu-row">
+          <span>AWS Certified Cloud Practitioner</span>
+          <span class="edu-year">2023</span>
+        </div>
+        <div class="edu-row">
+          <span>DeepLearning.AI – Building Systems with the ChatGPT API</span>
+          <span class="edu-year">2023</span>
+        </div>
+      </div>
+
+      <div class="availability-box">
+        <strong>Contact:</strong> <a href="tel:+918360915532" style="color:inherit; text-decoration:none;">+91 8360915532</a> &nbsp;|&nbsp;
+        <a href="mailto:theamannmishraa@gmail.com" style="color:inherit; text-decoration:none;">theamannmishraa@gmail.com</a> &nbsp;|&nbsp;
+        Open to senior AI engineering, founding engineer, and AI platform architecture roles &nbsp;|&nbsp;
+        <strong>Available immediately</strong>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
